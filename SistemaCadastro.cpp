@@ -1,7 +1,3 @@
-//Leonardo de Almeida Maderal
-//Matheus Bessegato Tales
-//Pietro Padeti
-
 #include <stdio.h>
 #include <string.h>
 #include <conio2.h>
